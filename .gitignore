@@ -1,0 +1,58 @@
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs/Editors ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+
+# --- Build output (for every module) ---
+**/target/
+**/out/
+**/build/
+
+# --- Logs & temp ---
+*.log
+**/logs/
+hs_err_pid*
+replay_pid*
+*.hprof
+*.swp
+*.swo
+*.tmp
+tmp/
+.temp/
+
+# --- Maven ---
+# Keep wrapper scripts & wrapper JAR, ignore downloaded dists
+**/.mvn/wrapper/dists/
+# (Do NOT ignore: mvnw, mvnw.cmd, .mvn/wrapper/maven-wrapper.jar)
+
+# --- Test/coverage artifacts ---
+**/surefire-reports/
+**/failsafe-reports/
+**/jacoco.exec
+**/jacoco/
+**/.pytest_cache/     # (harmless if not used)
+
+# --- Packages (usually live in target, but just in case) ---
+*.jar
+*.war
+*.ear
+
+# --- Env/config with secrets ---
+.env
+.env.*
+*.local
+*.secret
+*.keystore
+
+# --- Docker/compose runtime files (optional) ---
+**/.docker/
+**/docker-data/
